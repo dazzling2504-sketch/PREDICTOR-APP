@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Predictor App</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div class="app">
+    <header>
+      <div class="brand">
+        <img src="assets/logo.svg" alt="Predictor App logo" class="logo" width="40" height="40">
+        <div>
+          <h1>Predictor <span>App</span></h1>
+          <div class="sub" id="who">Hiring efficiency for KTCC</div>
+        </div>
+      </div>
+    </header>
+    <main id="m"></main>
+    <nav id="nv"></nav>
+  </div>
+
+  <!-- Load order matters: data -> model -> views -> app -->
+  <script src="js/data.js"></script>
+  <script src="js/model.js"></script>
+  <script src="js/views.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

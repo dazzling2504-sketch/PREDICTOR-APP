@@ -1,0 +1,6 @@
+{
+  "name": "predictor-app",
+  "version": "1.0.0",
+  "description": "Hiring efficiency predictor for SMEs (Recruiter + Candidate views)",
+  "scripts": { "start": "npx serve . -l 5500" }
+}
